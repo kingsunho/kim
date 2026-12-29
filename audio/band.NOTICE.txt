@@ -11,6 +11,12 @@ The samples were rendered from these sound libraries, layered and re-encoded:
 2) Fluid (R3) GM SoundFont (MIT)
    Copyright (c) 2000-2002, 2008 Frank Wen <getfrank@gmail.com>
 
+National anthems (played as scores inside the game, closing lines only; the harmony is our own):
+   Aegukga — 애국가, 기증 안익태, 공유마당, CC BY 4.0  (https://gongu.copyright.or.kr)
+   The Star-Spangled Banner, O Canada — public domain
+
+The two sound libraries above are used under this license:
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
