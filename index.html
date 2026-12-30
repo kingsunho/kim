@@ -25,10 +25,10 @@ small{display:block;margin-top:26px;opacity:.5;font-size:11px}
 /* [주의] 전부 함수 안에 둔다 — document.write 는 같은 window 를 다시 쓴다. 여기서 맨 위에 const APP_VERSION 을
    선언했더니 게임 쪽 const APP_VERSION 이 「이미 선언됨」 으로 통째로 죽었다(첫 시험에서 겪었다) */
 (function(){
-const APP_VERSION = '5.185.2';
-const P={s:'yWKqPF40d+3a84RaITWYWw==',i:'BhoGBDjnzHIYoDXk',n:250000};
+const APP_VERSION = '5.186.0';
+const P={s:'yWKqPF40d+3a84RaITWYWw==',i:'8NThQWTHTMR/vL39',n:250000};
 const D='';
-const C=["c05fe3ae950c753416ad9b09","a91cb41f7ba03b799a4dd393","a99b1081e2d695d7ecb82375","bea5a14a81cfaf4b688ba9df","bed1ead157f43ace686292c7","3932f27b1ebac40af6194f11","72d341ff457c54e8aa656fdd","f6f0f643d901482740982338","d8f80d008a2110bba61d6065","6f1ac15c2dd5f7df2cbb4c69","f4d40cbed9acde85ff205299","464b04a56bb7fc7486092642","25efaf8f8b5adbb3b3d0d27c","762401dc3c2015fe58ed0017","a3a12c20a3128aea2520303f","68c6fdce32285491e41fcaee","30b2a7a9d96cd74bed15ec51","1557f375ae9658af1d1f1786","8d193b519dd5fdea4fb38e4c","f8df1cb120041e1ea95eaf1e","da2acd194db81aad8b0693eb","cb435d13c0877f7abcfdf75f","6fb2d741f2a6e2afe4ff9219","3ebdb1d7692e7daa9414a31f","72577a34329f2cc3ee13962b","8f93fb5a57ae2688ae08dc8e","cdab3176e054152bd0aa1ca7","678c25adefc934e769b483db","4967efb3580f761bfa5514d4","8075f3ecdbbacaaa6aad3d64","3a9af992f04f4b5d3cf730d2","666c32d04cbd0589721f4ec9"];
+const C=["c05fe3ae950c753416ad9b09","a91cb41f7ba03b799a4dd393","c5d0b7f6d6e13b6268ef0e62","387a354e3b288a9d647e029d","2e297665038340206c1f2863","3932f27b1ebac40af6194f11","72d341ff457c54e8aa656fdd","f6f0f643d901482740982338","d8f80d008a2110bba61d6065","6f1ac15c2dd5f7df2cbb4c69","f4d40cbed9acde85ff205299","464b04a56bb7fc7486092642","25efaf8f8b5adbb3b3d0d27c","762401dc3c2015fe58ed0017","a3a12c20a3128aea2520303f","68c6fdce32285491e41fcaee","30b2a7a9d96cd74bed15ec51","1557f375ae9658af1d1f1786","669d8d4bba01a7d0cc63a983","f8df1cb120041e1ea95eaf1e","da2acd194db81aad8b0693eb","cb435d13c0877f7abcfdf75f","6fb2d741f2a6e2afe4ff9219","3ebdb1d7692e7daa9414a31f","72577a34329f2cc3ee13962b","8f93fb5a57ae2688ae08dc8e","cdab3176e054152bd0aa1ca7","678c25adefc934e769b483db","4967efb3580f761bfa5514d4","e4db4d75a1e831b04842a984","3a9af992f04f4b5d3cf730d2","666c32d04cbd0589721f4ec9"];
 /* [v5.177.133] 바이트 풀기 — Uint8Array.from(…, 함수) 는 4MB 본문에서 한 글자씩 함수를 불러 느렸다. 그냥 돈다 */
 const ub=s=>{ const b=atob(s), n=b.length, u=new Uint8Array(n); for(let i=0;i<n;i++) u[i]=b.charCodeAt(i); return u; };
 const bu=a=>{ const u=new Uint8Array(a); let s=''; for(let i=0;i<u.length;i++) s+=String.fromCharCode(u[i]); return btoa(s); };
